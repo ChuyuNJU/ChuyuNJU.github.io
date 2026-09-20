@@ -90,7 +90,10 @@ comments: false
           <!--待发布-->
           <a href="/files/data-structures/ch2.pdf">ch2</a>
           </span></td><td>—</td></tr>
-          <tr><td>第 3 章</td><td>栈和队列</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
+          <tr><td>第 3 章</td><td>栈和队列</td><td><span class="course-status">
+          <!--待发布-->
+          		<a href="/files/data-structures/ch3.pdf">ch3</a>
+          		</span></td><td>—</td></tr>
           <tr><td>第 4 章</td><td>字符串</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
           <tr><td>第 5 章</td><td>多维数组和广义表</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
           <tr><td>第 6 章</td><td>树与二叉树</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
@@ -116,13 +119,12 @@ comments: false
         <p><a href="/files/data-structures/HW2.pdf">HW2</a></p>
         <p>截止时间：9月24日</p>
       </article>
-      <!--<article class="course-assignment">
-        <h3>作业 3</h3>
-        <p>内容：待发布</p>
-        <p>截止时间：待公布</p>
-        <span class="course-status">尚未开放</span>
-      </article>
       <article class="course-assignment">
+        <h3>作业 3</h3>
+        <p><a href="/files/data-structures/HW3.pdf">HW3</a></p>
+        <p>截止时间：10月8日</p>
+      </article>
+      <!--<article class="course-assignment">
         <h3>课程实验 / Project</h3>
         <p>内容：待发布</p>
         <p>截止时间：待公布</p>

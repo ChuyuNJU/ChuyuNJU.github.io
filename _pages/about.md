@@ -19,6 +19,7 @@ I am currently a Tenure-track Assistant Professor (准聘助理教授 & 特聘�
 
 ### Recent News
 
+- [September 2026] One new paper was accepted by <font color="red">ACM IMWUT (ACM UbiComp 2027)</font>! Congratulations to Zhongkang!
 - [August 2026] One new paper was accepted by <font color="red">IEEE TMC</font>! Congratulations to Yiwen!
 - [August 2026] Two new papers were accepted by <font color="red">ACM IMWUT (ACM UbiComp 2026)</font>! Congratulations to Shiyuan and Yu!
 - [April 2026] One new paper was accepted by <font color="red">IEEE SECON</font>! Congratulations to Zhongkang!
@@ -26,18 +27,18 @@ I am currently a Tenure-track Assistant Professor (准聘助理教授 & 特聘�
 - [December 2025] I received <font color="red">Tang Zhongying Young Scholars</font>!
 - [December 2025] One new paper was accepted by <font color="red">IEEE INFOCOM</font>! Congratulations to Shiyuan!
 - [August 2025] One new paper was accepted by <font color="red">ACM IMWUT (ACM UbiComp 2025)</font>! Congratulations to Long!
-- [December 2024] I received <font color="red">Jiangsu Computer Federation Excellent Young Scientist Award</font>!
-- [December 2024] One new paper was accepted by <font color="red">IEEE INFOCOM 2025</font>! Congratulations to Zhongkang!
-- [November 2024] Two new papers were accepted by <font color="red">ACM IMWUT (ACM UbiComp 2025)</font>! Congratulations to Yiwen and Yi!
-- [August 2024] One new paper was accepted by <font color="red">ACM Mobicom 2024</font>!
-- [August 2024] Our research was funded by Natural Science Foundation of Jiangsu Province ---- Key Program. （<font color="red"><b>江苏省基础研究计划重点项目</b></font>）
-- [May 2024] Our team received the Top Ten Scientific and Technological Advances in the Industry Sector in Jiangsu Province (<font color="red">江苏省行业领域十大科技进展</font>)！
 
 
 
 <details>
 <summary>More</summary>
 
+- [December 2024] I received <font color="red">Jiangsu Computer Federation Excellent Young Scientist Award</font>!
+- [December 2024] One new paper was accepted by <font color="red">IEEE INFOCOM 2025</font>! Congratulations to Zhongkang!
+- [November 2024] Two new papers were accepted by <font color="red">ACM IMWUT (ACM UbiComp 2025)</font>! Congratulations to Yiwen and Yi!
+- [August 2024] One new paper was accepted by <font color="red">ACM Mobicom 2024</font>!
+- [August 2024] Our research was funded by Natural Science Foundation of Jiangsu Province ---- Key Program. （<font color="red"><b>江苏省基础研究计划重点项目</b></font>）
+- [May 2024] Our team received the Top Ten Scientific and Technological Advances in the Industry Sector in Jiangsu Province (<font color="red">江苏省行业领域十大科技进展</font>)！
 - [April 2025] One new paper was accepted by <font color="red">IEEE ICDCS 2025</font>! Congratulations to Wenhao!
 - [March 2025] One new paper was accepted by <font color="red">IEEE IJCNN 2025</font>! Congratulations to Ning!
 - [March 2025] One new paper was accepted by <font color="red">ACM ECPDC 2025</font>! Congratulations to Shuyu!
