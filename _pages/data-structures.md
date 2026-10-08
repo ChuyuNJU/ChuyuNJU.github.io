@@ -94,9 +94,12 @@ comments: false
           <!--待发布-->
           		<a href="/files/data-structures/ch3.pdf">ch3</a>
           		</span></td><td>—</td></tr>
-          <tr><td>第 4 章</td><td>字符串</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
-          <tr><td>第 5 章</td><td>多维数组和广义表</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
-          <tr><td>第 6 章</td><td>树与二叉树</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
+          <tr><td>第 4 章</td><td>数组、串、广义表</td><td><span class="course-status">
+          <!--待发布-->
+          <a href="/files/data-structures/ch4.pdf">ch4</a>
+          </span></td><td>—</td></tr>
+          <tr><td>第 5 章</td><td>树与二叉树</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
+          <tr><td>第 6 章</td><td>集合与字典</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
           <tr><td>第 7 章</td><td>搜索结构</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
           <tr><td>第 8 章</td><td>图</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
           <tr><td>第 9 章</td><td>排序</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
