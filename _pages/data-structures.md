@@ -135,12 +135,12 @@ comments: false
       </article>
       <article class="course-assignment">
         <h3>作业 4</h3>
-        <p><a href="/files/data-structures/HW4.pdf">HW3</a></p>
+        <p><a href="/files/data-structures/HW4.pdf">HW4</a></p>
         <p>截止时间：11月12日</p>
       </article>
       <article class="course-assignment">
         <h3>作业 5</h3>
-        <p><a href="/files/data-structures/HW3.pdf">HW3</a></p>
+        <p><a href="/files/data-structures/HW5.pdf">HW5</a></p>
         <p>截止时间：11月26日</p>
       </article>
       <!--<article class="course-assignment">
