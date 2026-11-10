@@ -98,8 +98,14 @@ comments: false
           <!--待发布-->
           <a href="/files/data-structures/ch4.pdf">ch4</a>
           </span></td><td>—</td></tr>
-          <tr><td>第 5 章</td><td>树与二叉树</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
-          <tr><td>第 6 章</td><td>集合与字典</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
+          <tr><td>第 5 章</td><td>树与二叉树</td><td><span class="course-status">
+          <!-- 待发布 -->
+          <a href="/files/data-structures/ch5.pdf">ch5</a>
+          </span></td><td>—</td></tr>
+          <tr><td>第 6 章</td><td>集合与字典</td><td><span class="course-status">
+          <!-- 待发布 -->
+          <a href="/files/data-structures/ch6.pdf">ch6</a>
+          </span></td><td>—</td></tr>
           <tr><td>第 7 章</td><td>搜索结构</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
           <tr><td>第 8 章</td><td>图</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
           <tr><td>第 9 章</td><td>排序</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
@@ -126,6 +132,16 @@ comments: false
         <h3>作业 3</h3>
         <p><a href="/files/data-structures/HW3.pdf">HW3</a></p>
         <p>截止时间：10月8日</p>
+      </article>
+      <article class="course-assignment">
+        <h3>作业 4</h3>
+        <p><a href="/files/data-structures/HW4.pdf">HW3</a></p>
+        <p>截止时间：11月12日</p>
+      </article>
+      <article class="course-assignment">
+        <h3>作业 5</h3>
+        <p><a href="/files/data-structures/HW3.pdf">HW3</a></p>
+        <p>截止时间：11月26日</p>
       </article>
       <!--<article class="course-assignment">
         <h3>课程实验 / Project</h3>
