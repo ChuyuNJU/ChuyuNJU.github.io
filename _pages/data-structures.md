@@ -114,8 +114,14 @@ comments: false
           <!-- 待发布 -->
           <a href="/files/data-structures/ch8.pdf">ch8</a>
           </span></td><td>—</td></tr>
-          <tr><td>第 9 章</td><td>排序</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
-          <tr><td>第 10 章</td><td>文件、外部排序与外部搜索</td><td><span class="course-status">待发布</span></td><td>—</td></tr>
+          <tr><td>第 9 章</td><td>排序</td><td><span class="course-status">
+          <!-- 待发布 -->
+          <a href="/files/data-structures/ch9.pdf">ch9</a>
+          </span></td><td>—</td></tr>
+          <tr><td>第 10 章</td><td>文件、外部排序与外部搜索</td><td><span class="course-status">
+          <!-- 待发布 -->
+          <a href="/files/data-structures/ch10.pdf">ch10</a>
+          </span></td><td>—</td></tr>
         </tbody>
       </table>
     </div>
@@ -158,6 +164,11 @@ comments: false
         <h3>作业 7</h3>
         <p><a href="/files/data-structures/HW7.pdf">HW7</a></p>
         <p>截止时间：12月17日</p>
+      </article>
+      <article class="course-assignment">
+        <h3>作业 8</h3>
+        <p><a href="/files/data-structures/HW8.pdf">HW8</a></p>
+        <p>截止时间：12月24日</p>
       </article>
       <!--<article class="course-assignment">
         <h3>课程实验 / Project</h3>
